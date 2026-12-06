@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cơm Gà Cô Nở - Đặc Sản Tuy Hoà</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              turmeric: {
+                50: "#FFFBEB",
+                100: "#FEF3C7",
+                200: "#FDE68A",
+                400: "#FBBF24",
+                500: "#F59E0B",
+                600: "#D97706",
+                700: "#B45309",
+              },
+              earth: {
+                800: "#292524",
+                900: "#1C1917",
+              },
+            },
+            fontFamily: {
+              sans: ['"Be Vietnam Pro"', "sans-serif"],
+              serif: ['"Playfair Display"', "serif"],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      .hero-pattern {
+        background-color: #fffbeb;
+        background-image:
+          radial-gradient(#f59e0b 0.75px, transparent 0.75px),
+          radial-gradient(#f59e0b 0.75px, #fffbeb 0.75px);
+        background-size: 30px 30px;
+        background-position:
+          0 0,
+          15px 15px;
+      }
+    </style>
+  </head>
+  <body class="bg-stone-50 text-earth-800 font-sans antialiased">
+    <!-- Thanh điều hướng -->
+    <header
+      class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-amber-100 shadow-sm"
+    >
+      <div
+        class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between"
+      >
+        <a href="#" class="flex items-center gap-2.5">
+          <span
+            class="w-9 h-9 rounded-full bg-turmeric-500 text-white flex items-center justify-center font-serif font-bold text-xl shadow"
+          >
+            N
+          </span>
+          <div>
+            <span
+              class="font-serif font-bold text-xl text-earth-900 tracking-tight block leading-none"
+            >
+              Cơm Gà Cô Nở
+            </span>
+            <span
+              class="text-[11px] uppercase tracking-widest text-turmeric-600 font-semibold"
+            >
+              Hương vị Tuy Hoà
+            </span>
+          </div>
+        </a>
+
+        <nav
+          class="hidden md:flex items-center gap-8 text-sm font-medium text-stone-600"
+        >
+          <a
+            href="#gioi-thieu"
+            class="hover:text-turmeric-600 transition-colors"
+            >Câu chuyện</a
+          >
+          <a href="#thuc-don" class="hover:text-turmeric-600 transition-colors"
+            >Thực đơn</a
+          >
+          <a href="#dia-chi" class="hover:text-turmeric-600 transition-colors"
+            >Địa chỉ & Liên hệ</a
+          >
+        </nav>
+
+        <a
+          href="#dia-chi"
+          class="bg-turmeric-500 hover:bg-turmeric-600 text-white text-sm font-semibold px-4 py-2 rounded-full shadow-sm transition-all transform hover:-translate-y-0.5"
+        >
+          Ghé Quán Ngay
+        </a>
+      </div>
+    </header>
+
+    <!-- Phần mở đầu (Hero) -->
+    <section
+      class="hero-pattern relative overflow-hidden pt-12 pb-20 lg:pt-20 lg:pb-28 border-b border-amber-100"
+    >
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div class="lg:col-span-7 space-y-6">
+            <div
+              class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-amber-100/80 border border-amber-200 text-turmeric-700 text-xs font-semibold"
+            >
+              <span>📍 35i Lê Lợi, Tuy Hoà, Đắk Lắk</span>
+            </div>
+
+            <h1
+              class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-earth-900 leading-tight"
+            >
+              Cơm Gà Cô Nở <br />
+              <span class="text-turmeric-600 italic font-semibold"
+                >Vàng ươm hạt ngọc, đậm đà vị quê</span
+              >
+            </h1>
+
+            <p
+              class="text-stone-600 text-base sm:text-lg leading-relaxed max-w-xl"
+            >
+              Hạt cơm dẻo thơm nấu từ nước luộc gà ta thả vườn cùng nghệ tươi,
+              ăn kèm thịt gà xé phay chắc ngọt, huyết luộc mềm thơm, rau răm và
+              chén nước mắm tỏi ớt pha chuẩn vị truyền thống.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a
+                href="#thuc-don"
+                class="bg-earth-900 hover:bg-earth-800 text-white font-semibold px-6 py-3.5 rounded-xl shadow-md transition-all flex items-center gap-2"
+              >
+                <span>Xem Thực Đơn</span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="h-4 w-4"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M19 9l-7 7-7-7"
+                  />
+                </svg>
+              </a>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=35i+Lê+Lợi,+Tuy+Hoà"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="bg-white hover:bg-amber-50 text-earth-900 border border-stone-300 font-semibold px-6 py-3.5 rounded-xl transition-all flex items-center gap-2"
+              >
+                <span>Chỉ đường Google Maps</span>
+              </a>
+            </div>
+
+            <div
+              class="grid grid-cols-3 gap-4 pt-6 border-t border-amber-200/70 max-w-md"
+            >
+              <div>
+                <p class="font-serif font-bold text-2xl text-earth-900">100%</p>
+                <p class="text-xs text-stone-500">Gà ta thả vườn tươi</p>
+              </div>
+              <div>
+                <p class="font-serif font-bold text-2xl text-earth-900">
+                  Nghệ Tươi
+                </p>
+                <p class="text-xs text-stone-500">Màu vàng tự nhiên</p>
+              </div>
+              <div>
+                <p class="font-serif font-bold text-2xl text-earth-900">
+                  Gia Truyền
+                </p>
+                <p class="text-xs text-stone-500">Nước mắm tỏi ớt</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hình ảnh thực tế món cơm gà -->
+          <div class="lg:col-span-5">
+            <div
+              class="relative bg-white p-4 sm:p-5 rounded-3xl shadow-xl border border-amber-100"
+            >
+              <div
+                class="relative aspect-[4/4] rounded-2xl overflow-hidden shadow-inner bg-amber-50"
+              >
+                <img
+                  src="images.jfif"
+                  alt="Đĩa cơm gà đặc trưng tại quán Cơm Gà Cô Nở"
+                  class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                />
+                <span
+                  class="absolute top-3 left-3 bg-turmeric-500/95 backdrop-blur-sm text-white text-xs font-bold px-3 py-1.5 rounded-full shadow"
+                >
+                  Món bán chạy nhất quán
+                </span>
+              </div>
+
+              <div class="mt-4 px-1">
+                <div class="flex items-center justify-between">
+                  <span class="font-serif font-bold text-lg text-earth-900"
+                    >Đĩa Cơm Gà Đặc Trưng</span
+                  >
+                  <span class="text-lg font-bold text-turmeric-600"
+                    >Từ 25.000đ</span
+                  >
+                </div>
+                <p class="text-xs text-stone-500 mt-1">
+                  Cơm nấu nước luộc gà • Thịt gà ta da vàng • Huyết • Rau răm &
+                  canh súp
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Điểm đặc biệt -->
+    <section id="gioi-thieu" class="py-16 bg-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span
+            class="text-turmeric-600 font-semibold text-xs uppercase tracking-widest"
+            >Bí quyết giữ chân thực khách</span
+          >
+          <h2 class="font-serif text-3xl font-bold text-earth-900 mt-2">
+            Tinh Tuý Trong Từng Hạt Cơm
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div
+            class="p-6 rounded-2xl bg-stone-50 border border-stone-100 hover:border-amber-200 transition-all"
+          >
+            <div
+              class="w-12 h-12 rounded-xl bg-amber-100 text-turmeric-700 flex items-center justify-center text-2xl mb-4"
+            >
+              🍚
+            </div>
+            <h3 class="font-bold text-lg text-earth-900 mb-2">
+              Cơm Nấu Nước Luộc Gà
+            </h3>
+            <p class="text-sm text-stone-600 leading-relaxed">
+              Gạo tẻ dẻo được rang sơ với tỏi phi thơm rồi nấu trực tiếp bằng
+              nước luộc gà ngọt thanh và nước cốt nghệ tươi, cho hạt cơm tơi
+              xốp, bóng bẩy.
+            </p>
+          </div>
+
+          <div
+            class="p-6 rounded-2xl bg-stone-50 border border-stone-100 hover:border-amber-200 transition-all"
+          >
+            <div
+              class="w-12 h-12 rounded-xl bg-amber-100 text-turmeric-700 flex items-center justify-center text-2xl mb-4"
+            >
+              🐓
+            </div>
+            <h3 class="font-bold text-lg text-earth-900 mb-2">
+              Gà Ta Da Giòn Thịt Ngọt
+            </h3>
+            <p class="text-sm text-stone-600 leading-relaxed">
+              Tuyển chọn gà ta thả vườn tươi mỗi sáng, luộc vừa chín tới giúp
+              lớp da vàng ươm giòn nhẹ, thớ thịt săn chắc, ngọt tự nhiên không
+              bở.
+            </p>
+          </div>
+
+          <div
+            class="p-6 rounded-2xl bg-stone-50 border border-stone-100 hover:border-amber-200 transition-all"
+          >
+            <div
+              class="w-12 h-12 rounded-xl bg-amber-100 text-turmeric-700 flex items-center justify-center text-2xl mb-4"
+            >
+              🥣
+            </div>
+            <h3 class="font-bold text-lg text-earth-900 mb-2">
+              Nước Mắm & Hành Ngâm
+            </h3>
+            <p class="text-sm text-stone-600 leading-relaxed">
+              Linh hồn của đĩa cơm nằm ở chén nước mắm tỏi ớt giã tay sền sệt,
+              ăn kèm hành tím ngâm chua ngọt và chén canh súp thanh mát.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Thực đơn -->
+    <section
+      id="thuc-don"
+      class="py-16 bg-amber-50/50 border-t border-amber-100"
+    >
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <span
+            class="text-turmeric-600 font-semibold text-xs uppercase tracking-widest"
+            >Phục vụ buổi sáng</span
+          >
+          <h2 class="font-serif text-3xl font-bold text-earth-900 mt-2">
+            Thực Đơn Quán Cô Nở
+          </h2>
+          <p class="text-sm text-stone-500 mt-2">
+            Tất cả các phần cơm đều đi kèm chén canh súp nóng, rau răm và đồ
+            chua.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+          <!-- Món 1 -->
+          <div
+            class="bg-white p-5 rounded-2xl border border-amber-100 shadow-sm flex items-center justify-between gap-4 hover:shadow-md transition-shadow"
+          >
+            <div>
+              <div class="flex items-center gap-2">
+                <h3 class="font-bold text-earth-900">Cơm Gà Xé Phay</h3>
+                <span
+                  class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-amber-100 text-turmeric-700"
+                  >Phổ biến</span
+                >
+              </div>
+              <p class="text-xs text-stone-500 mt-1">
+                Thịt gà ta xé trộn hành tây, rau răm, tiêu xay thơm nồng.
+              </p>
+            </div>
+            <span class="font-bold text-turmeric-600 text-lg whitespace-nowrap"
+              >20.000-35.000đ</span
+            >
+          </div>
+
+          <!-- Món 2 -->
+          <div
+            class="bg-white p-5 rounded-2xl border border-amber-100 shadow-sm flex items-center justify-between gap-4 hover:shadow-md transition-shadow"
+          >
+            <div>
+              <div class="flex items-center gap-2">
+                <h3 class="font-bold text-earth-900">Cơm Đùi Gà Góc Tư</h3>
+                <span
+                  class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-red-100 text-red-700"
+                  >Bán chạy</span
+                >
+              </div>
+              <p class="text-xs text-stone-500 mt-1">
+                Nguyên chiếc đùi gà góc tư chặt miếng vừa ăn, da vàng óng.
+              </p>
+            </div>
+            <span class="font-bold text-turmeric-600 text-lg whitespace-nowrap"
+              >90.000đ</span
+            >
+          </div>
+
+          <!-- Món 3 -->
+          <div
+            class="bg-white p-5 rounded-2xl border border-amber-100 shadow-sm flex items-center justify-between gap-4 hover:shadow-md transition-shadow"
+          >
+            <div>
+              <div class="flex items-center gap-2">
+                <h3 class="font-bold text-earth-900">Cơm Cánh Gà Ta</h3>
+              </div>
+              <p class="text-xs text-stone-500 mt-1">
+                Cánh gà luộc săn chắc, da giòn sần sật, chấm mắm tỏi ớt.
+              </p>
+            </div>
+            <span class="font-bold text-turmeric-600 text-lg whitespace-nowrap"
+              >35.000đ</span
+            >
+          </div>
+
+          <!-- Món 4 -->
+          <div
+            class="bg-white p-5 rounded-2xl border border-amber-100 shadow-sm flex items-center justify-between gap-4 hover:shadow-md transition-shadow"
+          >
+            <div>
+              <div class="flex items-center gap-2">
+                <h3 class="font-bold text-earth-900">Cơm Gà Lòng Trứng Non</h3>
+              </div>
+              <p class="text-xs text-stone-500 mt-1">
+                Gà xé kết hợp lòng mề giòn ngon và trứng non béo bùi.
+              </p>
+            </div>
+            <span class="font-bold text-turmeric-600 text-lg whitespace-nowrap"
+              >40.000đ</span
+            >
+          </div>
+
+          <!-- Món 5 -->
+          <div
+            class="bg-white p-5 rounded-2xl border border-amber-100 shadow-sm flex items-center justify-between gap-4 hover:shadow-md transition-shadow"
+          >
+            <div>
+              <div class="flex items-center gap-2">
+                <h3 class="font-bold text-earth-900">Cơm Gà Đặc Biệt Cô Nở</h3>
+              </div>
+              <p class="text-xs text-stone-500 mt-1">
+                Phần đầy đủ gồm đùi gà, gà xé, huyết, lòng mề và trứng non.
+              </p>
+            </div>
+            <span class="font-bold text-turmeric-600 text-lg whitespace-nowrap"
+              >55.000đ</span
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Địa chỉ & Hình ảnh quán -->
+    <section id="dia-chi" class="py-16 bg-white border-t border-stone-100">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="bg-earth-900 text-white rounded-3xl p-6 sm:p-10 shadow-xl overflow-hidden relative"
+        >
+          <div
+            class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10"
+          >
+            <div class="lg:col-span-7 space-y-5">
+              <span
+                class="inline-block px-3 py-1 rounded-full bg-turmeric-500/20 text-turmeric-400 text-xs font-semibold tracking-wider uppercase"
+              >
+                Ghé thăm quán
+              </span>
+              <h2 class="font-serif text-3xl sm:text-4xl font-bold">
+                Cơm Gà Cô Nở
+              </h2>
+              <p class="text-stone-300 text-sm sm:text-base leading-relaxed">
+                Không gian quán bình dân, sạch sẽ và gần gũi với nụ cười niềm nở
+                của cô chủ. Nhận đặt cơm phần số lượng lớn cho cơ quan, đoàn du
+                lịch.
+              </p>
+
+              <ul class="space-y-3 pt-2 text-sm sm:text-base">
+                <li class="flex items-start gap-3">
+                  <span class="text-turmeric-400 text-lg">📍</span>
+                  <div>
+                    <span class="font-semibold text-white">Địa chỉ:</span>
+                    <span class="text-stone-200">
+                      35i Lê Lợi, Tuy Hoà, Đắk Lắk</span
+                    >
+                  </div>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="text-turmeric-400 text-lg">⏰</span>
+                  <div>
+                    <span class="font-semibold text-white">Giờ phục vụ:</span>
+                    <span class="text-stone-200">
+                      06:30 – 10:00 (Tất cả các ngày trong tuần, trừ mùng 1 và
+                      ngày rằm)</span
+                    >
+                  </div>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="text-turmeric-400 text-lg">🛵</span>
+                  <div>
+                    <span class="font-semibold text-white">Dịch vụ:</span>
+                    <span class="text-stone-200">
+                      Ăn tại chỗ • Mang về • Giao hàng tận nơi</span
+                    >
+                  </div>
+                </li>
+              </ul>
+
+              <div class="pt-3 flex flex-wrap gap-3">
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=35i+Lê+Lợi,+Tuy+Hoà"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="bg-turmeric-500 hover:bg-turmeric-600 text-white font-semibold px-6 py-3 rounded-xl transition-colors inline-flex items-center gap-2 text-sm"
+                >
+                  <span>Mở Bản Đồ Chỉ Đường</span>
+                </a>
+                <button
+                  onclick="copyAddress()"
+                  id="copy-btn"
+                  class="bg-white/10 hover:bg-white/20 text-white font-medium px-5 py-3 rounded-xl transition-colors text-sm border border-white/15"
+                >
+                  Sao chép địa chỉ
+                </button>
+              </div>
+            </div>
+
+            <!-- Hình ảnh quán thực tế -->
+            <div class="lg:col-span-5">
+              <div
+                class="bg-stone-800/90 border border-stone-700 p-3 rounded-2xl space-y-3 shadow-lg"
+              >
+                <div
+                  class="aspect-square rounded-xl overflow-hidden bg-stone-700"
+                >
+                  <img
+                    src="images (1).jfif"
+                    alt="Không gian quán Cơm Gà Cô Nở tại 35i Lê Lợi"
+                    class="w-full h-full object-cover"
+                  />
+                </div>
+                <div
+                  class="px-1 pb-1 flex items-center justify-between text-xs text-stone-300"
+                >
+                  <span class="font-medium text-white">Quán Cơm Gà Cô Nở</span>
+                  <span class="text-turmeric-400">📍 35i Lê Lợi, Tuy Hoà</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chân trang -->
+    <footer
+      class="bg-stone-100 border-t border-stone-200 py-8 text-center text-xs text-stone-500"
+    >
+      <div class="max-w-6xl mx-auto px-4">
+        <p class="font-semibold text-earth-800 text-sm mb-1">Cơm Gà Cô Nở</p>
+        <p>Địa chỉ: 35i Lê Lợi, Tuy Hoà, Đắk Lắk</p>
+        <p class="mt-3 text-stone-400">
+          © 2026 Cơm Gà Cô Nở. Hân hạnh được phục vụ quý khách.
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      function copyAddress() {
+        const address = "35i Lê Lợi, Tuy Hoà, Đắk Lắk";
+        navigator.clipboard.writeText(address).then(() => {
+          const btn = document.getElementById("copy-btn");
+          const originalText = btn.innerText;
+          btn.innerText = "✓ Đã sao chép địa chỉ!";
+          btn.classList.add("bg-emerald-600", "border-emerald-500");
+          setTimeout(() => {
+            btn.innerText = originalText;
+            btn.classList.remove("bg-emerald-600", "border-emerald-500");
+          }, 2500);
+        });
+      }
+    </script>
+  </body>
+</html>
